@@ -12,13 +12,20 @@ In open source, I share findings and questions from AI-assisted pull request rev
 ## Achievements (With AI)
 
 - Found how a job could get stuck in line with no one left to pick it up. [Dify #46310](https://github.com/langgenius/dify/pull/46310#issuecomment-6992254631)
-- Found a case where a database put two rows in the wrong order. [Apache DataFusion #27597](https://github.com/apache/datafusion/pull/27597#issuecomment-7049002958)
+- Found five answers to an equation that had none. [SymPy #31746](https://github.com/sympy/sympy/pull/31746#issuecomment-7683246436)
+- Found a duplicate check that let both rows through. [Apache Hudi #20895](https://github.com/apache/hudi/pull/20895#issuecomment-7136160884)
 - Found a save that went through but was reported as failed after a retry. [Apache Iceberg Go #2679](https://github.com/apache/iceberg-go/pull/2679#issuecomment-7136908103)
-- Found a query that ran directly but wouldn’t start from a saved plan. [Apache Flink #30080](https://github.com/apache/flink/pull/30080#issuecomment-7151901415)
+- Found a case where a model turned `[5, 6]` into `[6, 12]` when reconstructing its input. [Hugging Face Transformers #51852](https://github.com/huggingface/transformers/pull/51852#issuecomment-7524683921)
 - Found an error message that pointed to the wrong line. [Apache Spark #60724](https://github.com/apache/spark/pull/60724#issuecomment-7112147391)
-- Spotted how writing `.123000` as `.123` could make a search miss a match. [ClickHouse #133245](https://github.com/ClickHouse/ClickHouse/pull/133245#issuecomment-7063928589)
 
-## Start Here
+[Full review portfolio](https://shihchengwei-lab.github.io/portfolio/)
+
+## Games
+
+- [LGTM](https://lgtm-flame.vercel.app/en/) — A swipe game about working with an AI coding agent. Swipe left to push back. Right to regret it.
+- [Whisper](https://whisper-gamma-five.vercel.app/?lang=en) — A cosmic horror game where one AI tells you the truth and another tries to keep you sane.
+
+## Tools
 
 | Repo | What It Is For |
 |---|---|
