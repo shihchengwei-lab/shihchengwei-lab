@@ -1,15 +1,12 @@
-# shihchengwei-lab
+# SC Wei
 
-I make games and tools with coding agents.
-AI writes the code. I set the goals, question its choices, and ask for evidence that the result does what I asked.
+I review open-source pull requests with AI. When a finding looks plausible, I run the same example before and after the change to see what a user would notice.
 
-In open source, I share findings and questions from AI-assisted pull request reviews.
+[Selected reviews](#selected-reviews) · [Full portfolio](https://shihchengwei-lab.github.io/portfolio/) · [How I verify AI findings](https://shihchengwei-lab.github.io/)
 
-## Skills
+I also make games and tools with coding agents. AI writes the code. I set the goals, question its choices, and ask for evidence that the result does what I asked.
 
-- Proficient in prompt engineering
-
-## Achievements (With AI)
+## Selected reviews
 
 <table>
 <tr>
@@ -38,8 +35,6 @@ In open source, I share findings and questions from AI-assisted pull request rev
 </tr>
 </table>
 
-[Full review portfolio](https://shihchengwei-lab.github.io/portfolio/)
-
 ## Games
 
 <table>
@@ -57,10 +52,13 @@ A cosmic horror game where one AI tells you the truth and another tries to keep 
 </tr>
 </table>
 
+[Inkcrow Studio library](https://ebook-one-rho.vercel.app/en/index.html)
+
 ## Tools
 
 | Repo | What It Is For |
 |---|---|
+| [Quota Karma](https://github.com/shihchengwei-lab/quota-karma) | My workflow for reviewing one pull request at a time, reproducing findings, and deciding which ones are worth sharing. |
 | [arc-9](https://github.com/shihchengwei-lab/arc-9) | A manually invoked Codex review skill that traces causes and proposes concrete changes from requirements and evidence. |
 | [Masters’ Nudge](https://github.com/shihchengwei-lab/masters-nudge) | Short structural feedback while a coding agent works, with published comparisons of results and costs. |
 | [project-6s](https://github.com/shihchengwei-lab/project-6s) | A Codex skill for cleaning up outdated docs, duplicate artifacts, and stale tests. |
