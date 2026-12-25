@@ -39,6 +39,13 @@ I also make games and tools with coding agents. AI writes the code. I set the go
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://little-dukes-of-solomon-game.vercel.app/en/"><img src="assets/little-dukes.jpg" alt="Play Little Dukes of Solomon" width="100%"></a><br>
+<a href="https://little-dukes-of-solomon-game.vercel.app/en/"><strong>Play Little Dukes of Solomon →</strong></a><br>
+You get two clauses per contract. The dukes of Hell get to decide the rest.
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://lgtm-flame.vercel.app/en/"><img src="assets/lgtm.png" alt="Play LGTM" width="100%"></a><br>
 <a href="https://lgtm-flame.vercel.app/en/"><strong>Play LGTM →</strong></a><br>
