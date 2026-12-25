@@ -37,27 +37,15 @@ I also make games and tools with coding agents. AI writes the code. I set the go
 
 ## Games
 
-<table>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://little-dukes-of-solomon-game.vercel.app/en/"><img src="assets/little-dukes.jpg" alt="Play Little Dukes of Solomon" width="100%"></a><br>
-<a href="https://little-dukes-of-solomon-game.vercel.app/en/"><strong>Play Little Dukes of Solomon →</strong></a><br>
-You get two clauses per contract. The dukes of Hell get to decide the rest.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://lgtm-flame.vercel.app/en/"><img src="assets/lgtm.png" alt="Play LGTM" width="100%"></a><br>
-<a href="https://lgtm-flame.vercel.app/en/"><strong>Play LGTM →</strong></a><br>
-A swipe game about working with an AI coding agent. Swipe left to push back. Right to regret it.
-</td>
-<td width="50%" valign="top">
-<a href="https://whisper-gamma-five.vercel.app/?lang=en"><img src="assets/whisper.png" alt="Play Whisper" width="100%"></a><br>
-<a href="https://whisper-gamma-five.vercel.app/?lang=en"><strong>Play Whisper →</strong></a><br>
-A cosmic horror game where one AI tells you the truth and another tries to keep you sane.
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://lgtm-flame.vercel.app/en/"><img src="assets/lgtm.png" alt="Play LGTM" width="32%"></a>
+<a href="https://little-dukes-of-solomon-game.vercel.app/en/"><img src="assets/little-dukes.png" alt="Play Little Dukes of Solomon" width="32%"></a>
+<a href="https://whisper-gamma-five.vercel.app/?lang=en"><img src="assets/whisper.png" alt="Play Whisper" width="32%"></a>
+</p>
+
+- <a href="https://lgtm-flame.vercel.app/en/"><strong>Play LGTM →</strong></a> A swipe game about working with an AI coding agent. Swipe left to push back. Right to regret it.
+- <a href="https://little-dukes-of-solomon-game.vercel.app/en/"><strong>Play Little Dukes of Solomon for free →</strong></a> Two clauses per contract. The dukes of Hell decide the rest.<br>The signet ring works on coding agents, too. <a href="https://github.com/shihchengwei-lab/solomon-key">Solomon’s Key →</a>
+- <a href="https://whisper-gamma-five.vercel.app/?lang=en"><strong>Play Whisper →</strong></a> A cosmic horror game where one AI tells you the truth and another tries to keep you sane.
 
 [Inkcrow Studio library](https://ebook-one-rho.vercel.app/en/index.html)
 
