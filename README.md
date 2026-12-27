@@ -1,10 +1,12 @@
 # SC Wei
 
-I review open-source pull requests with AI. When a finding looks plausible, I run the same example before and after the change to see what a user would notice.
+I started out making games with AI. I ended up building tools for the AI that was supposed to be building the games.
 
-[Selected reviews](#selected-reviews) · [Full portfolio](https://shihchengwei-lab.github.io/portfolio/) · [How I verify AI findings](https://shihchengwei-lab.github.io/)
+AI writes the code. I set the goals, question its choices, and ask for evidence that the result does what I asked.
 
-I also make games and tools with coding agents. AI writes the code. I set the goals, question its choices, and ask for evidence that the result does what I asked.
+I also review open-source pull requests with AI. When something looks wrong, I try the same example before and after the change to see what a user would notice.
+
+[Review portfolio](https://shihchengwei-lab.github.io/portfolio/) · [How I verify AI findings](https://shihchengwei-lab.github.io/articles/verify-ai-findings/)
 
 ## Selected reviews
 
@@ -56,26 +58,22 @@ A cosmic horror game where one AI tells you the truth and another tries to keep 
 </tr>
 </table>
 
-[Inkcrow Studio library](https://ebook-one-rho.vercel.app/en/index.html)
-
 ## Tools
 
-| Repo | What It Is For |
+| Tool | What I use it for |
 |---|---|
-| [Quota Karma](https://github.com/shihchengwei-lab/quota-karma) | My workflow for reviewing one pull request at a time, reproducing findings, and deciding which ones are worth sharing. |
-| [arc-9](https://github.com/shihchengwei-lab/arc-9) | A manually invoked Codex review skill that traces causes and proposes concrete changes from requirements and evidence. |
-| [Masters’ Nudge](https://github.com/shihchengwei-lab/masters-nudge) | Short structural feedback while a coding agent works, with published comparisons of results and costs. |
-| [project-6s](https://github.com/shihchengwei-lab/project-6s) | A Codex skill for cleaning up outdated docs, duplicate artifacts, and stale tests. |
+| [Quota Karma](https://github.com/shihchengwei-lab/quota-karma) | Testing a suspected bug before and after a change to decide whether to comment. |
+| [arc-9](https://github.com/shihchengwei-lab/arc-9) | Getting an independent review of how a design could fail in practice. |
+| [Masters’ Nudge](https://github.com/shihchengwei-lab/masters-nudge) | Giving Codex feedback on code structure between edits. |
+| [project-6s](https://github.com/shihchengwei-lab/project-6s) | Checking what would break if I deleted a file that looks obsolete. |
 
-## Current Shape
+## Writing
 
-Games are where this started. The tools grew out of problems I kept running
-into while working with coding agents.
+Some of my experiments with AI turned into books. One of them involves a goose.
 
-Sometimes I end up building a tool for the agent that was supposed to be
-building the game.
+[Inkcrow Studio Library →](https://ebook-one-rho.vercel.app/en/index.html)
 
-The thing can exist and still need to be smaller, clearer, and better.
+---
 
 > **Your AI agent has completed the task.**<br>
 > All tests passed.
@@ -106,14 +104,14 @@ Welcome to my workflow.
 
 </details>
 
-
 </details>
 
 ## How I Work
 
 I draw on basic ideas from industrial safety: designing hazards out,
-interlocks, and pointing and calling. They shape the questions I ask
-when working with coding agents.
+interlocks, and pointing and calling.
+
+If a coding agent keeps making the same mistake, I look for a way to make that mistake impossible.
 
 The questions I keep coming back to:
 
