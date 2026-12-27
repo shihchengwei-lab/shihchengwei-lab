@@ -69,9 +69,9 @@ A cosmic horror game where one AI tells you the truth and another tries to keep 
 
 ## Writing
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/goose-rest.svg"><img align="right" width="214" alt="A goose and a stack of books" src="assets/goose.svg"></picture>
-
 Some of my experiments with AI turned into books. One of them involves a goose.
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/goose-rest.svg"><img width="214" alt="A goose and a stack of books" src="assets/goose.svg"></picture></p>
 
 [Inkcrow Studio Library →](https://ebook-one-rho.vercel.app/en/index.html)
 
