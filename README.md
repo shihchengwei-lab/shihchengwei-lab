@@ -6,7 +6,7 @@ AI writes the code. I set the goals, question its choices, and ask for evidence 
 
 I also review open-source pull requests with AI. When something looks wrong, I try the same example before and after the change to see what a user would notice.
 
-[Review portfolio](https://shihchengwei-lab.github.io/portfolio/) · [How I verify AI findings](https://shihchengwei-lab.github.io/articles/verify-ai-findings/)
+**[Play my games](#games)** · [Review portfolio](https://shihchengwei-lab.github.io/portfolio/) · [How I verify AI findings](https://shihchengwei-lab.github.io/articles/verify-ai-findings/)
 
 ## Selected reviews
 
@@ -21,7 +21,7 @@ I also review open-source pull requests with AI. When something looks wrong, I t
 </tr>
 <tr>
 <td align="center" width="75"><img src="assets/double.png" alt="" width="48" height="48"></td>
-<td><strong>Double Trouble</strong> · <a href="https://github.com/apache/hudi/pull/20895#issuecomment-7136160884">Apache Hudi #20895</a><br>Found a duplicate check that let both rows through.</td>
+<td><strong>Seeing Double</strong> · <a href="https://github.com/apache/hudi/pull/20895#issuecomment-7136160884">Apache Hudi #20895</a><br>Found a duplicate check that let both rows through.</td>
 </tr>
 <tr>
 <td align="center" width="75"><img src="assets/save.png" alt="" width="48" height="48"></td>
@@ -113,7 +113,7 @@ interlocks, and pointing and calling.
 
 If a coding agent keeps making the same mistake, I look for a way to make that mistake impossible.
 
-The questions I keep coming back to:
+I keep asking the same three questions.
 
 1. Do we need this?
 2. Can we change the design so this special case is no longer needed?
