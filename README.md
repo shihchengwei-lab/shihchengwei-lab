@@ -39,7 +39,7 @@ I also review open-source pull requests with AI. When something looks wrong, I t
 
 ## Games
 
-<a href="https://little-dukes-of-solomon-game.vercel.app/en/"><img src="assets/little-dukes.png" alt="Play Little Dukes of Solomon" width="100%"></a>
+<a href="https://little-dukes-of-solomon-game.vercel.app/en/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/little-dukes.png"><img src="assets/dukes.svg" alt="Play Little Dukes of Solomon" width="100%"></picture></a>
 
 <a href="https://little-dukes-of-solomon-game.vercel.app/en/"><strong>Play Little Dukes of Solomon for free →</strong></a> Two clauses per contract. The dukes of Hell decide the rest.<br>The signet ring works on coding agents, too. <a href="https://github.com/shihchengwei-lab/solomon-key">Solomon’s Key →</a>
 
@@ -51,7 +51,7 @@ I also review open-source pull requests with AI. When something looks wrong, I t
 A swipe game about working with an AI coding agent. Swipe left to push back. Right to regret it.
 </td>
 <td width="50%" valign="top">
-<a href="https://whisper-gamma-five.vercel.app/?lang=en"><img src="assets/whisper.png" alt="Play Whisper" width="100%"></a><br>
+<a href="https://whisper-gamma-five.vercel.app/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/whisper-night.svg"><img src="assets/whisper.png" alt="Play Whisper" width="100%"></picture></a><br>
 <a href="https://whisper-gamma-five.vercel.app/?lang=en"><strong>Play Whisper →</strong></a><br>
 A cosmic horror game where one AI tells you the truth and another tries to keep you sane.
 </td>
@@ -68,6 +68,8 @@ A cosmic horror game where one AI tells you the truth and another tries to keep 
 | [project-6s](https://github.com/shihchengwei-lab/project-6s) | Checking what would break if I deleted a file that looks obsolete. |
 
 ## Writing
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/goose-rest.svg"><img align="right" width="214" alt="A goose and a stack of books" src="assets/goose.svg"></picture>
 
 Some of my experiments with AI turned into books. One of them involves a goose.
 
