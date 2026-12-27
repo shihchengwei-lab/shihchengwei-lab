@@ -6,7 +6,7 @@ AI writes the code. I set the goals, question its choices, and ask for evidence 
 
 I also review open-source pull requests with AI. When something looks wrong, I try the same example before and after the change to see what a user would notice.
 
-**[Play my games](#games)** · [Review portfolio](https://shihchengwei-lab.github.io/portfolio/) · [How I verify AI findings](https://shihchengwei-lab.github.io/articles/verify-ai-findings/)
+**[Play my games](#user-content-games)** · [Review portfolio](https://shihchengwei-lab.github.io/portfolio/) · [How&nbsp;I&nbsp;verify&nbsp;AI&nbsp;findings](https://shihchengwei-lab.github.io/articles/verify-ai-findings/)
 
 ## Selected reviews
 
